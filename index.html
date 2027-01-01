@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maison Exemple, stand B12</title>
+<meta name="description" content="Maison Exemple, stand B12 : choisissez vos produits, on vous rappelle avec les prix.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800;900&display=swap">
+<style>
+:root{--red:#b3261a;--deep:#6f120b;--sun:#ffcf33;--olive:#2c3b18;--ink:#231410}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-bottom:96px}
+body{margin:0;background:var(--red);color:var(--ink);color-scheme:light;font:400 16px/1.55 Alexandria,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h2{font-size:clamp(32px,8.6vw,56px);line-height:1.08;font-weight:900;text-wrap:balance}[dir=rtl] h1,[dir=rtl] h2{line-height:1.38!important}
+button,a.btn{font:inherit;font-weight:700;min-height:56px;border:0;border-radius:14px;padding:12px 22px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;text-align:center;transition:transform .15s}button:active,a.btn:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}img{display:block;max-width:100%;height:auto}
+.sun{background:var(--sun);color:var(--ink)}.wa{background:#0b6b3a;color:#fff}
+.band{padding:clamp(48px,9vw,96px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+header{background:radial-gradient(90% 60% at 50% 70%,#d8402c,var(--red) 70%);color:#fff;overflow:hidden;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px max(5vw,18px);max-width:1260px;margin:auto}.top b{font-size:19px;font-weight:900}
+.top button{min-height:44px;padding:6px 16px;background:#fff;color:var(--deep)}
+.hero{text-align:center;padding:14px 18px 0;max-width:760px;margin:auto;position:relative;z-index:1}
+.hero h1{font-size:clamp(40px,12.2vw,84px);line-height:1.02;font-weight:900;text-wrap:balance}.hero p{font-size:clamp(17px,4.4vw,21px);margin:14px auto 20px;max-width:26em}
+.hero .btn{min-width:min(100%,320px);font-size:18px}
+.shot{width:min(100%,780px);margin:-2px auto 0;aspect-ratio:1300/1274;animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+header::after{content:"";position:absolute;inset:auto 0 0;height:calc(min(100vw,780px)*.373);background:linear-gradient(#deb033,#f2c236 60%,#ffd84a 82%,#c9a12f 84%,#b9932a);z-index:0}
+.shot{position:relative;z-index:1}@media(min-width:960px){header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:30px;padding:0 max(4vw,calc(50vw - 620px))}.top{grid-column:1/-1;width:100%;padding:16px 0}.hero{align-self:center;text-align:start;margin:0;padding:0 0 60px}.hero p{margin:20px 0 28px}.shot{width:100%;max-height:calc(100vh - 76px);object-fit:contain;object-position:bottom;align-self:end}header::after{display:none}header{background:linear-gradient(#b3261a,#b3261a)}.shot{border-radius:0}}
+@keyframes up{from{transform:translateY(40px)}}
+</style>
+<header>
+ <div class="top"><b data-t="brand">Maison Exemple</b><button id="lang" lang="ar">العربية</button></div>
+ <div class="hero"><h1 data-t="h1">Remplissez votre carton.</h1><p data-t="lead">Choisissez nos produits, on vous rappelle avec les prix. Stand B12.</p><a class="btn sun" id="cta" href="#produits" data-t="see">Choisir mes produits</a></div>
+ <img class="shot" src="hero.webp" width="1300" height="1274" alt="Six produits Maison Exemple sur une table jaune, avec tomates, piments et olives">
+</header>
+
+<style>
+#produits{background:#fff}#produits p.sub{color:#654a42;margin:12px 0 28px;font-size:17px}
+#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.p{border-radius:22px;padding:18px 12px 12px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;color:var(--i)}
+.p .im{height:clamp(170px,46vw,290px);display:grid;grid-template-rows:100%;place-items:end center;width:100%}.p img{max-height:100%;width:auto;filter:drop-shadow(0 14px 10px #0000003d);transition:transform .35s cubic-bezier(.2,1.6,.4,1)}.p.on img{transform:translateY(-6px) rotate(-3deg)}
+.p h3{font-size:17px;line-height:1.3;font-weight:800;margin-top:16px}.p small{font-size:14px;margin-bottom:12px}
+.ctl{margin-top:auto;width:100%;height:52px}.ctl>button{width:100%;min-height:52px;padding:6px;font-size:15px;background:var(--i);color:#fff}
+.st{display:grid;grid-template-columns:46px minmax(0,1fr) 46px;align-items:center;background:#fff;border-radius:14px;height:52px;color:var(--ink);font-weight:800}.st button{min-height:52px;padding:0;background:none;font-size:26px;color:var(--i)}.st span{font-size:14px;line-height:1.15}
+@media(min-width:800px){#list{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.p{padding:30px 22px 22px}.p h3{font-size:22px}}
+</style>
+<section class="band" id="produits"><div class="in"><h2 data-t="ph">Qu'est-ce qu'on met dedans ?</h2><p class="sub" data-t="pp">Touchez un produit, il part dans votre carton.</p><div id="list"></div></div></section>
+
+<style>
+#demande{background:var(--olive);color:#fff;overflow:hidden}#demande .in{display:grid;gap:26px}
+.box{position:relative;width:min(100%,620px);margin:56px auto 0;aspect-ratio:1000/460}.box>img{position:absolute;inset:0;width:100%;height:100%}
+#pack{position:absolute;left:13%;right:13%;bottom:22%;height:92%;display:flex;justify-content:center;align-items:flex-end;gap:0}#pack img{height:auto;max-height:100%;width:calc(100%/max(var(--c),4.6));flex:none;object-fit:contain;object-position:bottom;animation:drop .55s cubic-bezier(.3,1.5,.5,1) both}@keyframes drop{from{transform:translateY(-130px) rotate(8deg);opacity:0}}
+#sum{font-size:17px;margin-top:12px}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:24px 18px;display:grid;gap:15px}
+label{font-weight:700;font-size:15px;display:block;margin-bottom:6px}input,select{font:inherit;font-size:17px;width:100%;min-height:54px;border:2px solid #b89e94;border-radius:12px;padding:8px 14px;background:#fff;color:var(--ink)}input:focus,select:focus{border-color:var(--olive);outline:2px solid var(--olive)}
+.err{color:#a11212;font-size:14px;font-weight:500;margin-top:5px;display:none}.bad .err{display:block}.bad input,.bad select{border-color:#a11212}form button{width:100%;font-size:18px;min-height:60px}
+@media(min-width:860px){#demande .in{grid-template-columns:1fr 1fr;align-items:center;gap:56px}form{padding:34px}}
+</style>
+<section class="band" id="demande"><div class="in">
+ <div><h2 data-t="fh">Votre carton est presque prêt</h2><p id="sum"></p><div class="box"><img src="b_back.webp" alt=""><div id="pack"></div><img src="b_front.webp" alt=""></div></div>
+ <form id="f" novalidate>
+  <div><label for="nom" data-t="nom">Votre nom</label><input id="nom" autocomplete="name"><p class="err" data-t="e1">Écrivez votre nom.</p></div>
+  <div><label for="ent" data-t="ent">Votre magasin ou entreprise</label><input id="ent" autocomplete="organization"><p class="err" data-t="e2">Écrivez le nom de votre magasin.</p></div>
+  <div><label for="wil" data-t="wil">Wilaya</label><select id="wil"></select><p class="err" data-t="e3">Choisissez votre wilaya.</p></div>
+  <div><label for="tel" data-t="tel">Téléphone</label><input id="tel" type="tel" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="05 55 12 34 56"><p class="err" data-t="e4">Vérifiez le numéro : il commence par 05, 06 ou 07.</p></div>
+  <button class="wa" data-t="send">Envoyer mon carton</button>
+ </form>
+</div></section>
+
+<style>
+footer{background:var(--sun)}footer .in{display:grid;gap:12px}footer p{max-width:40em}footer .note{font-size:14px}footer{padding-bottom:120px!important}
+.bar{position:fixed;inset:auto 0 0;z-index:5;padding:10px max(4vw,12px) 12px;transition:transform .35s cubic-bezier(.2,.9,.3,1)}.bar.off{transform:translateY(130%);visibility:hidden;transition:transform .3s,visibility 0s .3s}
+.bar a{width:100%;max-width:560px;margin:auto;display:flex;justify-content:space-between;min-height:64px;box-shadow:0 10px 30px #00000059;font-size:17px;padding:8px 18px}
+#n{background:var(--ink);color:#fff;min-width:38px;height:38px;border-radius:19px;display:grid;place-items:center;font-weight:800}#n.pop{animation:pop .4s}@keyframes pop{40%{transform:scale(1.5)}}
+.fly{position:fixed;z-index:9;pointer-events:none}
+dialog{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;background:var(--red);color:#fff;overflow:auto}
+.out{max-width:480px;margin:auto;padding:26px 18px 30px;min-height:100%;display:grid;align-content:center;gap:16px}.out h2{font-size:32px}.out>p{font-size:17px}
+.ph{background:#fff;color:var(--ink);border:8px solid #1a1110;border-radius:34px;overflow:hidden;box-shadow:0 24px 50px #0000005c}
+.hd{background:#0b6b3a;color:#fff;padding:13px 18px;display:flex;justify-content:space-between;font-weight:700}
+.row{display:grid;grid-template-columns:42px 1fr auto;gap:12px;padding:12px 16px;border-top:1px solid #eadfd9;align-items:center;line-height:1.35}.row i{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;color:#fff;background:#8a6f64}.row b{display:block;font-size:15px}.row small{font-size:14px;color:#654a42;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.row time{font-size:13px;color:#654a42}
+.new{background:#e4f7da;animation:inn .7s .35s cubic-bezier(.2,1.3,.4,1) both}.new i{background:#0b6b3a}.new time{color:#0b6b3a;font-weight:700}@keyframes inn{from{transform:translateY(-70px);opacity:0}}
+.msg{margin:0 14px 14px;background:#d6f7c6;border-radius:14px;padding:13px 15px;white-space:pre-line;overflow-wrap:anywhere;font-size:15px;line-height:1.5}.cell{background:#e4f7da}
+.old{opacity:.6}.ex{font-size:13px;color:#654a42;padding:9px 16px;border-top:1px solid #eadfd9}
+.da{display:grid;gap:10px}.da button{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+</style>
+<footer class="band"><div class="in"><h2 data-t="ch">On vous attend au stand B12</h2><p data-t="cp">Venez goûter et comparer les formats.</p><p class="note" data-t="note">Démonstration : Maison Exemple et ses produits sont fictifs.</p></div></footer>
+<div class="bar off"><a class="btn sun" href="#demande"><span data-t="bar">Envoyer mon carton</span><span id="n">0</span></a></div>
+<dialog id="dlg" aria-labelledby="dh"><div class="out"><h2 id="dh" data-t="dh">Et voilà ce que l'exposant reçoit</h2><p data-t="dp">Un vrai contact, avec les produits qui l'intéressent.</p>
+<div class="ph"><div class="hd"><span data-t="inbox">Demandes du salon</span><span id="tot">4</span></div><div id="new"></div><div class="cell"><div class="msg" id="msg"></div></div><div id="old"></div><div class="ex" data-t="ex">Les trois demandes du bas sont des exemples.</div></div>
+<div class="da"><a class="btn sun" id="go" target="_blank" rel="noopener" data-t="go">Ouvrir dans WhatsApp</a><button id="back" data-t="back">Revenir à la page</button></div></div></dialog>
+
+<script>{
+const $=i=>document.getElementById(i),q=s=>document.querySelector(s);
+const AR={brand:'Maison Exemple',h1:'املأ كرتونتك.',lead:'اختر ما يهمّك من منتجاتنا، وسنتصل بك لنعطيك الأسعار. الجناح B12.',see:'اختيار المنتجات',ph:'ماذا نضع فيها؟',pp:'اضغط على أي منتج لإضافته إلى كرتونتك.',fh:'كرتونتك جاهزة تقريبًا',nom:'الاسم',ent:'اسم المحل أو المؤسسة',wil:'الولاية',tel:'رقم الهاتف',send:'إرسال الطلب',e1:'اكتب الاسم.',e2:'اكتب اسم المحل.',e3:'اختر الولاية.',e4:'تأكد من الرقم: يبدأ بـ 05 أو 06 أو 07.',ch:'ننتظرك في الجناح B12',cp:'تفضّل لتذوّق منتجاتنا واختيار الأحجام.',note:'هذه صفحة تجريبية: علامة Maison Exemple ومنتجاتها خيالية.',bar:'إرسال الطلب',dh:'هذا ما يصل إلى العارض',dp:'معلومات الزبون والمنتجات التي تهمّه.',inbox:'طلبات الصالون',ex:'الطلبات الثلاثة في الأسفل أمثلة فقط.',go:'فتح واتساب',back:'العودة إلى الصفحة'};
+const FR={};document.querySelectorAll('[data-t]').forEach(e=>FR[e.dataset.t]=e.textContent);
+const P=[['harissa','Harissa','هريسة','380 g','380 غ',24,'#ffd84a','#7d150d'],['huile','Huile d\'olive','زيت الزيتون','1 L','1 ل',12,'#dfe3ac','#33421c'],['olives','Olives vertes','زيتون أخضر','720 g','720 غ',12,'#c9d48a','#33421c'],['figue','Confiture de figues','مربى التين','370 g','370 غ',12,'#ffb9a6','#561a38'],['tomate','Tomate concentrée','طماطم مركّزة','400 g','400 غ',24,'#f58a70','#6f120b'],['datte','Pâte de dattes','غرس (عجينة التمر)','500 g','500 غ',20,'#f2c078','#5a2d12']];
+const X={fr:{add:'Mettre dans le carton',u:n=>n+(n>1?' cartons':' carton'),per:'Carton de',pick:'Choisir une wilaya',none:'Il est encore vide. Vous pouvez aussi l\'envoyer ainsi et on vous présente toute la gamme.',sum:(a,c)=>`${a} ${a>1?'produits':'produit'}, ${c} ${c>1?'cartons':'carton'}.`,m:['Bonjour Maison Exemple, je vous ai vus au salon.','Nom','Magasin','Wilaya','Téléphone','Mon carton','Toute la gamme'],now:'maintenant',less:'Retirer',more:'Ajouter',lang:'العربية',old:[['G','Grossiste, Constantine','Huile d\'olive, Harissa','11:42'],['S','Supérette, El Tarf','Olives vertes','11:15'],['R','Restaurant, Annaba','Tomate concentrée','10:50']]},
+ar:{add:'أضف إلى الكرتونة',u:n=>n==1?'كرتونة واحدة':n==2?'كرتونتان':n+(n<11?' كراتين':' كرتونة'),per:'كرتونة من',pick:'اختر الولاية',none:'ما زالت فارغة. يمكنك إرسال طلبك هكذا، وسنعرض عليك كل منتجاتنا.',sum:(a,c)=>`المنتجات: ${a}، عدد الكراتين: ${c}.`,m:['السلام عليكم، زرت جناحكم Maison Exemple في الصالون.','الاسم','المحل','الولاية','الهاتف','طلبي','كل المنتجات'],now:'الآن',less:'إزالة',more:'إضافة',lang:'Français',old:[['ج','تاجر جملة، قسنطينة','زيت الزيتون، هريسة','11:42'],['م','محل مواد غذائية، الطارف','زيتون أخضر','11:15'],['ط','مطعم، عنابة','طماطم مركّزة','10:50']]}};
+const W='Adrar|أدرار,Chlef|الشلف,Laghouat|الأغواط,Oum El Bouaghi|أم البواقي,Batna|باتنة,Béjaïa|بجاية,Biskra|بسكرة,Béchar|بشار,Blida|البليدة,Bouira|البويرة,Tamanrasset|تمنراست,Tébessa|تبسة,Tlemcen|تلمسان,Tiaret|تيارت,Tizi Ouzou|تيزي وزو,Alger|الجزائر,Djelfa|الجلفة,Jijel|جيجل,Sétif|سطيف,Saïda|سعيدة,Skikda|سكيكدة,Sidi Bel Abbès|سيدي بلعباس,Annaba|عنابة,Guelma|قالمة,Constantine|قسنطينة,Médéa|المدية,Mostaganem|مستغانم,M\'Sila|المسيلة,Mascara|معسكر,Ouargla|ورقلة,Oran|وهران,El Bayadh|البيض,Illizi|إليزي,Bordj Bou Arréridj|برج بوعريريج,Boumerdès|بومرداس,El Tarf|الطارف,Tindouf|تندوف,Tissemsilt|تيسمسيلت,El Oued|الوادي,Khenchela|خنشلة,Souk Ahras|سوق أهراس,Tipaza|تيبازة,Mila|ميلة,Aïn Defla|عين الدفلى,Naâma|النعامة,Aïn Témouchent|عين تموشنت,Ghardaïa|غرداية,Relizane|غليزان,Timimoun|تيميمون,Bordj Badji Mokhtar|برج باجي مختار,Ouled Djellal|أولاد جلال,Béni Abbès|بني عباس,In Salah|عين صالح,In Guezzam|عين قزام,Touggourt|تقرت,Djanet|جانت,El M\'Ghair|المغير,El Meniaa|المنيعة,Aflou|أفلو,Barika|بريكة,El Kantara|القنطرة,Bir El Ater|بئر العاتر,El Aricha|العريشة,Ksar Chellala|قصر الشلالة,Aïn Oussara|عين وسارة,Messaad|مسعد,Ksar El Boukhari|قصر البخاري,Bou Saâda|بوسعادة,El Abiodh Sidi Cheikh|الأبيض سيدي الشيخ'.split(',').map(w=>w.split('|'));
+let L='fr',S={};const a=()=>L=='ar'?1:0,ids=()=>Object.keys(S).map(Number),tot=()=>Object.values(S).reduce((x,y)=>x+y,0);
+const ctl=i=>S[i]?`<div class="st"><button type="button" data-i="${i}" data-d="-1" aria-label="${X[L].less} ${P[i][1+a()]}">−</button><span aria-live="polite">${X[L].u(S[i])}</span><button type="button" data-i="${i}" data-d="1" aria-label="${X[L].more} ${P[i][1+a()]}">+</button></div>`:`<button type="button" data-i="${i}" data-d="1">${X[L].add}</button>`;
+let heroSeen=1,formSeen=0;const bar=()=>q('.bar').classList.toggle('off',!!(formSeen||heroSeen||!tot()));
+function sync(){document.querySelectorAll('.p').forEach((e,i)=>{e.classList.toggle('on',!!S[i]);e.querySelector('.ctl').innerHTML=ctl(i)});
+ const k=ids(),c=$('pack');[...c.children].forEach(e=>S[e.dataset.i]||e.remove());k.forEach(i=>{if(!c.querySelector(`[data-i="${i}"]`)){const m=new Image;m.src=P[i][0]+'.webp';m.alt=P[i][1+a()];m.dataset.i=i;c.append(m)}});c.style.setProperty('--c',k.length);
+ $('sum').textContent=k.length?X[L].sum(k.length,tot()):X[L].none;$('n').textContent=tot();bar()}
+function lang(l){L=l;const x=X[l],w=$('wil').value,d=document.documentElement;d.lang=l;d.dir=a()?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=(a()?AR:FR)[e.dataset.t]);$('lang').textContent=x.lang;$('lang').lang=a()?'fr':'ar';
+ $('list').innerHTML=P.map((p,i)=>`<article class="p" style="background:${p[6]};--i:${p[7]}"><div class="im"><img src="${p[0]}.webp" alt=""></div><h3>${p[1+a()]}</h3><small>${p[3+a()]}${a()?'،':','} ${x.per.toLowerCase()} ${p[5]}</small><div class="ctl"></div></article>`).join('');
+ $('wil').innerHTML=`<option value="">${x.pick}</option>`+W.map((v,i)=>`<option value="${i}">${String(i+1).padStart(2,0)} ${v[a()]}</option>`).join('');$('wil').value=w;sync()}
+function fly(img){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const r=img.getBoundingClientRect(),c=img.cloneNode(),t=$('n').getBoundingClientRect();c.className='fly';Object.assign(c.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'});document.body.append(c);
+ const dx=t.left+t.width/2-r.left-r.width/2,dy=Math.min(t.top,innerHeight-60)-r.top-r.height/2;
+ c.animate([{transform:'none'},{transform:`translate(${dx*.35}px,${Math.min(-60,dy*.1)}px) rotate(14deg) scale(.8)`,offset:.4},{transform:`translate(${dx}px,${dy}px) rotate(50deg) scale(.12)`,opacity:.7}],{duration:720,easing:'ease-in-out'}).onfinish=()=>{c.remove();$('n').classList.remove('pop');void $('n').offsetWidth;$('n').classList.add('pop')}}
+$('lang').onclick=()=>lang(L=='fr'?'ar':'fr');
+$('list').onclick=e=>{const b=e.target.closest('button'),im=e.target.closest('.im');if(!b&&!im)return;const card=e.target.closest('.p'),i=[...$('list').children].indexOf(card),d=b?+b.dataset.d:1;S[i]=(S[i]||0)+d;if(S[i]<1)delete S[i];if(S[i]>99)S[i]=99;sync();if(b)(card.querySelector(`[data-d="${d}"]`)||card.querySelector('.ctl button')).focus({preventScroll:true});if(d>0)fly(card.querySelector('.im img'))};
+const ok={nom:v=>v.trim(),ent:v=>v.trim(),wil:v=>v!=='',tel:v=>/^(0|\+213|00213)[567]\d{8}$/.test(v.replace(/[\s.\-()]/g,''))};
+const check=i=>{const g=!!ok[i]($(i).value);$(i).parentNode.classList.toggle('bad',!g);$(i).setAttribute('aria-invalid',!g);return g};
+for(const i in ok)$(i).addEventListener('input',()=>$(i).parentNode.classList.contains('bad')&&check(i));
+const esc=s=>s.replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),row=(r,c)=>`<div class="row ${c}"><i>${esc(r[0])}</i><div><b>${esc(r[1])}</b><small>${esc(r[2])}</small></div><time>${r[3]}</time></div>`;
+$('f').onsubmit=e=>{e.preventDefault();const bad=Object.keys(ok).filter(i=>!check(i));if(bad.length)return $(bad[0]).focus();
+ const x=X[L],m=x.m,s=a()?': ':' : ',k=ids(),n=$('nom').value.trim(),w=W[$('wil').value][a()];
+ const t=[m[0],'',m[1]+s+n,m[2]+s+$('ent').value.trim(),m[3]+s+w,m[4]+s+$('tel').value.trim(),'',(m[5]+s).trimEnd(),...(k.length?k.map(i=>`- ${P[i][1+a()]} ${P[i][3+a()]}${s}${x.u(S[i])}`):['- '+m[6]])].join('\n');
+ $('msg').textContent=t;$('go').href='https://wa.me/?text='+encodeURIComponent(t);
+ $('new').innerHTML=row([[...n][0].toUpperCase(),n+(a()?'، ':', ')+w,k.length?k.map(i=>P[i][1+a()]).join(a()?'، ':', '):m[6],x.now],'new');$('old').innerHTML=x.old.map(r=>row(r,'old')).join('');$('dlg').showModal();$('dlg').scrollTop=0};
+$('back').onclick=()=>$('dlg').close();
+const io=new IntersectionObserver(v=>{v.forEach(e=>{if(e.target==$('f'))formSeen=e.isIntersecting;else heroSeen=e.isIntersecting});bar()});io.observe($('cta'));io.observe($('f'));
+const start=d=>{S=d?.s||{};lang(d?.l||'fr');for(const i in ok)if(d?.v?.[i])$(i).value=d.v[i]};
+start();
+}</script></body></html>
